@@ -1,0 +1,5 @@
+{
+  "name": "GameTressure",
+  "description": "A modern, mobile-first game deal aggregator and tracker using the CheapShark API. Features live search, store filtering, and real-time deal alerts with a sleek dark-mode interface.",
+  "requestFramePermissions": []
+}
